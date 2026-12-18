@@ -2,6 +2,11 @@ name = "rbt-ocaml"
 language = "OCaml"
 description = "Red-Black Tree property-based testing workload (OCaml)."
 
+strategies = [
+  "qcheck:bespoke",
+  "qcheck:typebased",
+]
+
 mutations = [
   "delete_4",
   "insert_1",
