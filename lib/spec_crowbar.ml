@@ -66,8 +66,8 @@ let prop_C_InsertInsert gen =
     (fun t k k' v v' ->
       guard (is_rbt t);
       check
-        (insert k v (insert k' v' t)
-        = if k = k' then insert k v t else insert k' v' (insert k v t)))
+        (to_list (insert k v (insert k' v' t))
+        = to_list (if k = k' then insert k v t else insert k' v' (insert k v t))))
 
 let prop_C_InsertDelete gen =
   add_test ~name:"C_InsertDelete" [ gen; int; int; int ] (fun t k k' v ->
