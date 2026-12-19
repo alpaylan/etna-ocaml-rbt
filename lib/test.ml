@@ -7,7 +7,7 @@ open Crowbar
 open Nat
 
 let ( << ) f g x = f (g x)
-let qi = small_int
+let qi = nat_small
 let ci = int8
 
 let test_prop_InsertValid : rbt property =

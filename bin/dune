@@ -1,4 +1,4 @@
 (executables
- (public_names rbt rbt-sampler)
- (names main main_sampler)
+ (public_names rbt rbt-sampler rbt-replay)
+ (names main main_sampler main_replay)
  (libraries rbt cmdliner unix qcheck threads))
